@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ieee-tech-department/static/css/main.e6c13ad2.css",
+    "main.js": "/ieee-tech-department/static/js/main.9cb3c502.js",
+    "static/js/453.b5c1fe6f.chunk.js": "/ieee-tech-department/static/js/453.b5c1fe6f.chunk.js",
+    "index.html": "/ieee-tech-department/index.html",
+    "main.e6c13ad2.css.map": "/ieee-tech-department/static/css/main.e6c13ad2.css.map",
+    "main.9cb3c502.js.map": "/ieee-tech-department/static/js/main.9cb3c502.js.map",
+    "453.b5c1fe6f.chunk.js.map": "/ieee-tech-department/static/js/453.b5c1fe6f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9cb3c502.js"
+  ]
+}
